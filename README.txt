@@ -1,0 +1,1 @@
+Life Learning Leaders website. Publish this folder with GitHub Pages. Confirm privacy claims match final app and SDKs. Add app store links when available. Support: life.learning.leaders@gmail.com.
